@@ -8,8 +8,8 @@
 - [ ] 2. User Management
   - [x] Implement default user model
   - [x] Implement default role model
-  - [ ] Implement user registration
-  - [ ] Implement user login
+  - [x] Implement user registration
+  - [x] Implement user login
   - [ ] Implement user roles (DBAdmin, Manager, Customer)
 - [ ] 3. Product Management
   - [ ] Create product model
